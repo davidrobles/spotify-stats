@@ -1,0 +1,6 @@
+node_modules/
+.env
+.spotify-tokens.json
+spotify-api-output.json
+.DS_Store
+*.log

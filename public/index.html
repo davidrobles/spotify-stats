@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify Stats Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Spotify API Dashboard</p>
+        <h1>Your Listening Stats</h1>
+        <p class="subtitle">Top artists, tracks, recent plays, and raw API response details.</p>
+      </header>
+
+      <section class="panel controls">
+        <div class="control-row">
+          <label for="range">Range</label>
+          <select id="range">
+            <option value="short_term">Short term (~4 weeks)</option>
+            <option value="medium_term" selected>Medium term (~6 months)</option>
+            <option value="long_term">Long term</option>
+          </select>
+        </div>
+        <div class="control-row">
+          <label for="limit">Items</label>
+          <input id="limit" type="number" min="1" max="50" value="10" />
+        </div>
+        <div class="control-row check-row">
+          <input id="thisYear" type="checkbox" />
+          <label for="thisYear">Closest to this year (uses long term)</label>
+        </div>
+        <button id="loadBtn">Load Stats</button>
+      </section>
+
+      <section id="status" class="status"></section>
+      <section id="apiCalls" class="panel hidden"></section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2 id="artistsTitle">Top Artists</h2>
+          <ol id="artistsList" class="list"></ol>
+        </article>
+        <article class="panel">
+          <h2 id="tracksTitle">Top Tracks</h2>
+          <ol id="tracksList" class="list"></ol>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Recently Played</h2>
+        <ol id="recentList" class="list"></ol>
+      </section>
+
+      <section class="panel">
+        <div class="raw-header">
+          <h2>Raw API Output</h2>
+          <button id="refreshRawBtn" class="ghost">Refresh</button>
+        </div>
+        <pre id="rawJson" class="raw-json"></pre>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
