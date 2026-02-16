@@ -45,6 +45,48 @@ You will see:
 
 Raw API output is saved to `spotify-api-output.json`.
 
+### CLI sample usage
+
+Run default stats (medium term, 10 items):
+
+```bash
+npm run stats
+```
+
+Run closest "this year" view (uses `long_term`):
+
+```bash
+npm run stats -- --this-year
+```
+
+Run a custom range and limit:
+
+```bash
+npm run stats -- --range short_term --limit 20
+```
+
+Example output:
+
+```text
+[api] GET /v1/me/top/artists params={"time_range":"long_term","limit":"10"}
+[api] /v1/me/top/artists status=200
+[api] GET /v1/me/top/tracks params={"time_range":"long_term","limit":"10"}
+[api] /v1/me/top/tracks status=200
+[api] GET /v1/me/player/recently-played params={"limit":"10"}
+[api] /v1/me/player/recently-played status=200
+
+Top Artists (long term)
+-----------------------
+ 1. Oasis (3 top tracks)
+ 2. Radiohead (2 top tracks)
+ ...
+
+Top Tracks (long term)
+----------------------
+ 1. Supersonic by Oasis (4.7 min)
+ ...
+```
+
 ## 5. View stats in browser
 
 ```bash
