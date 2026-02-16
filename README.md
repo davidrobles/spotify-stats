@@ -97,6 +97,10 @@ Then open:
 
 - `http://127.0.0.1:3000`
 
+Web UI preview:
+
+![Spotify Stats Web UI screenshot](docs/web-ui-screenshot.svg)
+
 The web interface includes:
 
 - Top artists with top-track counts

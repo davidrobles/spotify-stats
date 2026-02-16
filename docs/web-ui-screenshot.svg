@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173627"/>
+      <stop offset="100%" stop-color="#0a1410"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="30" y="24" width="1220" height="70" rx="14" fill="#12221a" stroke="#264536"/>
+  <text x="55" y="52" fill="#1ed760" font-family="Avenir Next, Segoe UI, Arial" font-size="16">Spotify API Dashboard</text>
+  <text x="55" y="79" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="30" font-weight="700">Your Listening Stats</text>
+
+  <rect x="30" y="110" width="1220" height="92" rx="14" fill="#12221a" stroke="#264536"/>
+  <text x="55" y="145" fill="#9bc2ab" font-family="Avenir Next, Segoe UI, Arial" font-size="15">Range: Medium term (~6 months)</text>
+  <text x="340" y="145" fill="#9bc2ab" font-family="Avenir Next, Segoe UI, Arial" font-size="15">Items: 10</text>
+  <rect x="980" y="130" width="240" height="46" rx="10" fill="#1ed760"/>
+  <text x="1048" y="160" fill="#06220f" font-family="Avenir Next, Segoe UI, Arial" font-size="16" font-weight="700">Load Stats</text>
+
+  <rect x="30" y="218" width="595" height="220" rx="14" fill="#12221a" stroke="#264536"/>
+  <rect x="655" y="218" width="595" height="220" rx="14" fill="#12221a" stroke="#264536"/>
+  <text x="55" y="252" fill="#63f0d6" font-family="Avenir Next, Segoe UI, Arial" font-size="22" font-weight="700">Top Artists (long term)</text>
+  <text x="680" y="252" fill="#63f0d6" font-family="Avenir Next, Segoe UI, Arial" font-size="22" font-weight="700">Top Tracks (long term)</text>
+
+  <text x="55" y="287" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">1. Oasis (3 top tracks)</text>
+  <text x="55" y="315" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">2. Foo Fighters (2 top tracks)</text>
+  <text x="55" y="343" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">3. Radiohead (2 top tracks)</text>
+  <text x="55" y="371" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">4. Cage The Elephant (1 top track)</text>
+
+  <text x="680" y="287" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">1. Supersonic by Oasis (4.7 min)</text>
+  <text x="680" y="315" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">2. Everlong by Foo Fighters (4.2 min)</text>
+  <text x="680" y="343" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="17">3. No Surprises by Radiohead (3.8 min)</text>
+
+  <rect x="30" y="454" width="1220" height="110" rx="14" fill="#12221a" stroke="#264536"/>
+  <text x="55" y="488" fill="#ffb3d6" font-family="Avenir Next, Segoe UI, Arial" font-size="22" font-weight="700">Recently Played</text>
+  <text x="55" y="516" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="16">1. Song A by Artist X (played 2/16/2026, 9:10 AM)</text>
+  <text x="55" y="540" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="16">2. Song B by Artist Y (played 2/16/2026, 9:06 AM)</text>
+
+  <rect x="30" y="580" width="1220" height="110" rx="14" fill="#12221a" stroke="#264536"/>
+  <text x="55" y="614" fill="#e8fff1" font-family="Avenir Next, Segoe UI, Arial" font-size="22" font-weight="700">Raw API Output</text>
+  <text x="55" y="642" fill="#9bc2ab" font-family="SF Mono, Menlo, monospace" font-size="15">{"generated_at":"2026-02-16T17:00:00.000Z","time_range":"long_term","limit":10,...}</text>
+
+  <text x="1070" y="705" fill="#9bc2ab" font-family="Avenir Next, Segoe UI, Arial" font-size="12">Example UI preview</text>
+</svg>
